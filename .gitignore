@@ -3,3 +3,4 @@ __pycache__/
 .venv/
 customer-segments.csv
 segment-profiles.csv
+sales-forecast.csv

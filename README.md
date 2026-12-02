@@ -1,6 +1,6 @@
 # THRINEX Analytics
 
-[Sales dashboard](https://arunkumarkathiravan.github.io/THRINEX-Dashboard/) · [Customer segmentation](https://arunkumarkathiravan.github.io/THRINEX-Dashboard/segmentation.html)
+[Sales dashboard](https://arunkumarkathiravan.github.io/THRINEX-Dashboard/) · [Customer segmentation](https://arunkumarkathiravan.github.io/THRINEX-Dashboard/segmentation.html) · [Predictive Analytics](https://arunkumarkathiravan.github.io/THRINEX-Dashboard/forecast.html)
 
 ## Customer segmentation
 
@@ -22,6 +22,12 @@ Reference: [Customer Segmentation Using Machine Learning (K-Means Clustering)](h
 ## Sales dashboard
 
 `index.html` provides sales KPIs, revenue charts, filters and CSV/Excel import. Excel parsing loads SheetJS from a CDN. Sample sales and customer datasets are separate educational datasets.
+
+## Predictive Analytics
+
+Open `forecast.html` to forecast monthly revenue using a straight-line regression. The page fills missing calendar months with zero, holds the latest 20% of months out of training (at least three where possible), and reports MAE and WAPE on that test period. Choose a 3, 6 or 12 month forecast horizon. Import a CSV with `date,revenue` columns or use the included sample. Input is processed in the browser. A shaded range is estimated from test errors and is not a formal confidence interval.
+
+Run the companion Python model with `pip install -r requirements.txt` and `python forecast_sales.py monthly-sales-sample.csv --horizon 6`. It uses pandas and scikit-learn and writes `sales-forecast.csv`.
 
 ## Hosting
 
