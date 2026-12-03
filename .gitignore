@@ -4,3 +4,4 @@ __pycache__/
 customer-segments.csv
 segment-profiles.csv
 sales-forecast.csv
+reports/

@@ -32,3 +32,7 @@ Run the companion Python model with `pip install -r requirements.txt` and `pytho
 ## Hosting
 
 Static HTML, CSS and JavaScript served by GitHub Pages from the root of `main`. No build step or backend is needed.
+
+## Data Cleaning & Reporting
+
+Open cleaning.html to import sales CSV data, normalize formats, remove exact duplicates, reject invalid essential fields and download cleaned data and a visual HTML report. Run python clean_report.py cleaning-sample.csv --output reports for repeatable automation with no external dependencies. No scheduled task is configured. Sample input is synthetic.

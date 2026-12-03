@@ -1,0 +1,13 @@
+order_id,date,category,revenue
+ S001 ,2025/01/02, electronics ,$300
+S001,2025-01-02,ELECTRONICS,300
+S002,2025-01-04,apparel,120
+S003,2025/02/10,,200
+S004,2025-02-11,HOME,
+S005,2025-02-30,Home,80
+,2025-03-01,Accessories,60
+S006,2025-03-03,HOME,450
+S007,2025-03-10,Apparel,-20
+S008,2025-04-01,Electronics,"$1,250.00"
+S009,2025-04-09, accessories ,75
+S010,2025-05-11,Home,160
